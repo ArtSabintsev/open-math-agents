@@ -1,0 +1,40 @@
+18:55:59 budget (App token, limit 15000): core 14940, graphql 9984, queue 5386, busy 16/16
+18:55:59 budget pace: 19 calls/min, 57 min to reset, slots allowed 16
+18:56:13 budget (App token, limit 15000): core 14939, graphql 9984, queue 5353, busy 16/16
+18:56:13 budget pace: 14 calls/min, 57 min to reset, slots allowed 16
+18:56:28 budget (App token, limit 15000): core 14938, graphql 9984, queue 5353, busy 16/16
+18:56:28 budget pace: 10 calls/min, 57 min to reset, slots allowed 16
+18:56:43 budget (App token, limit 15000): core 14928, graphql 9984, queue 5353, busy 16/16
+18:56:43 budget pace: 20 calls/min, 56 min to reset, slots allowed 16
+18:56:58 budget (App token, limit 15000): core 14920, graphql 9984, queue 5353, busy 16/16
+18:56:58 budget pace: 24 calls/min, 56 min to reset, slots allowed 16
+18:57:14 budget (App token, limit 15000): core 14917, graphql 9984, queue 5353, busy 16/16
+18:57:14 budget pace: 19 calls/min, 56 min to reset, slots allowed 16
+18:57:29 budget (App token, limit 15000): core 14909, graphql 9984, queue 5353, busy 16/16
+18:57:29 budget pace: 23 calls/min, 56 min to reset, slots allowed 16
+18:57:44 budget (App token, limit 15000): core 14898, graphql 9984, queue 5343, busy 16/16
+18:57:44 budget pace: 30 calls/min, 55 min to reset, slots allowed 16
+18:57:59 budget (App token, limit 15000): core 14891, graphql 9984, queue 5323, busy 16/16
+18:57:59 budget pace: 29 calls/min, 55 min to reset, slots allowed 16
+18:58:14 budget (App token, limit 15000): core 14886, graphql 9984, queue 5323, busy 16/16
+18:58:14 budget pace: 26 calls/min, 55 min to reset, slots allowed 16
+18:58:28 budget (App token, limit 15000): core 14881, graphql 9984, queue 5323, busy 16/16
+18:58:28 budget pace: 24 calls/min, 55 min to reset, slots allowed 16
+18:58:43 budget (App token, limit 15000): core 14876, graphql 9984, queue 5323, busy 16/16
+18:58:43 budget pace: 22 calls/min, 54 min to reset, slots allowed 16
+18:58:58 budget (App token, limit 15000): core 14858, graphql 9984, queue 5323, busy 16/16
+18:58:58 budget pace: 38 calls/min, 54 min to reset, slots allowed 16
+18:59:14 budget (App token, limit 15000): core 14851, graphql 9984, queue 5323, busy 16/16
+18:59:14 budget pace: 34 calls/min, 54 min to reset, slots allowed 16
+18:59:30 budget (App token, limit 15000): core 14846, graphql 9984, queue 5337, busy 16/16
+18:59:30 budget pace: 28 calls/min, 53 min to reset, slots allowed 16
+18:59:45 budget (App token, limit 15000): core 14819, graphql 9984, queue 5337, busy 16/16
+18:59:45 budget pace: 54 calls/min, 53 min to reset, slots allowed 16
+19:00:01 budget (App token, limit 15000): core 14814, graphql 9984, queue 5299, busy 16/16
+19:00:01 budget pace: 42 calls/min, 53 min to reset, slots allowed 16
+19:00:16 budget (App token, limit 15000): core 14808, graphql 9984, queue 5299, busy 16/16
+19:00:16 budget pace: 36 calls/min, 53 min to reset, slots allowed 16
+19:00:31 budget (App token, limit 15000): core 14799, graphql 9984, queue 5299, busy 16/16
+19:00:31 budget pace: 36 calls/min, 52 min to reset, slots allowed 16
+19:00:45 budget (App token, limit 15000): core 14787, graphql 9984, queue 5299, busy 16/16
+19:00:46 budget pace: 41 calls/min, 52 min to reset, slots allowed 16
